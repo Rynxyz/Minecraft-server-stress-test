@@ -1,7 +1,7 @@
 import mineflayer from 'mineflayer'
 
-const BOT_COUNT = 49
-const SERVER_HOST = 'us-01.cudanodes.xyz'
+const BOT_COUNT = 20
+const SERVER_HOST = 'server.example.com'
 const SERVER_PORT = 25565
 const BOT_VERSION = '1.21.8'
 const SPAWN_DELAY = 4500 //Minimum 4500ms to avoid server overload
